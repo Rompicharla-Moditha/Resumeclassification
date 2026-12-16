@@ -1,8 +1,8 @@
 streamlit
-pandas
-numpy
-scikit-learn
-matplotlib
-seaborn
 pypdf
 python-docx
+pandas
+numpy
+scikit-learn==1.6.1
+nltk
+matplotlib
